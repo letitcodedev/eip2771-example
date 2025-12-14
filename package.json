@@ -1,0 +1,18 @@
+{
+  "name": "eip2771-example",
+  "version": "1.0.0",
+  "description": "Minimal EIP-2771 demo for ERC20 and ERC721",
+  "scripts": {
+    "compile": "hardhat compile",
+    "test": "hardhat test",
+    "clean": "hardhat clean"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^4.0.0",
+    "hardhat": "^2.19.0",
+    "typescript": "^5.3.0"
+  },
+  "dependencies": {
+    "@openzeppelin/contracts": "^5.0.0"
+  }
+}
